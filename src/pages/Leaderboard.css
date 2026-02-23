@@ -1,0 +1,143 @@
+.lb-page {
+  padding: calc(var(--nav-height) + 40px) 0 60px;
+}
+
+.lb-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.lb-title-wrap { display: flex; align-items: center; gap: 16px; }
+.lb-trophy { color: #FFD700; }
+.lb-title { font-size: 2rem; font-weight: 800; }
+.lb-subtitle { font-size: 0.9rem; color: var(--text-secondary); margin-top: 2px; }
+
+.lb-info { display: flex; gap: 10px; flex-wrap: wrap; }
+.lb-info-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--bg-card);
+  border: 1px solid var(--border-secondary);
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+}
+
+/* Podium */
+.podium {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.podium-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 24px 20px;
+  background: var(--bg-card);
+  border: 2px solid var(--border-secondary);
+  border-radius: var(--radius-lg);
+  min-width: 140px;
+  position: relative;
+  transition: transform var(--transition-fast);
+}
+
+.podium-1 {
+  border-color: rgba(255, 215, 0, 0.4);
+  background: linear-gradient(135deg, rgba(255,215,0,0.06), var(--bg-card));
+  transform: scale(1.05);
+}
+.podium-2 { border-color: rgba(192,192,192,0.3); }
+.podium-3 { border-color: rgba(205,127,50,0.3); }
+.podium-you { box-shadow: 0 0 24px rgba(124, 58, 237, 0.35); }
+
+.podium-rank-icon { margin-bottom: 2px; }
+.podium-avatar { font-size: 2.5rem; margin: 4px 0; }
+.podium-username { font-size: 0.88rem; font-weight: 700; color: var(--text-primary); text-align: center; }
+.podium-score { font-size: 1.1rem; font-weight: 900; color: var(--text-primary); }
+.podium-completed { font-size: 0.75rem; color: var(--text-muted); }
+
+.you-badge {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  background: var(--accent-primary);
+  color: white;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+}
+
+/* Table */
+.lb-table {
+  background: var(--bg-card);
+  border: 1px solid var(--border-secondary);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.lb-table-header {
+  display: grid;
+  grid-template-columns: 50px 1fr 120px 100px;
+  padding: 12px 20px;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-secondary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.lb-row {
+  display: grid;
+  grid-template-columns: 50px 1fr 120px 100px;
+  padding: 14px 20px;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  align-items: center;
+  transition: background var(--transition-fast);
+}
+
+.lb-row:last-child { border-bottom: none; }
+.lb-row:hover { background: rgba(255,255,255,0.03); }
+.lb-row-you { background: rgba(124, 58, 237, 0.07); }
+
+.lb-rank { font-size: 0.9rem; font-weight: 700; color: var(--text-muted); }
+.lb-rank-1 { color: #FFD700; }
+.lb-rank-2 { color: #C0C0C0; }
+.lb-rank-3 { color: #CD7F32; }
+
+.lb-user { display: flex; align-items: center; gap: 10px; }
+.lb-avatar { font-size: 1.4rem; }
+.lb-uname { font-size: 0.9rem; font-weight: 600; color: var(--text-primary); }
+
+.you-badge-sm {
+  font-size: 0.68rem;
+  font-weight: 700;
+  background: var(--accent-primary-glow);
+  color: var(--accent-primary-light);
+  border: 1px solid var(--border-primary);
+  padding: 1px 7px;
+  border-radius: var(--radius-full);
+}
+
+.lb-completed { font-size: 0.88rem; font-weight: 600; color: var(--text-secondary); }
+.lb-score { font-size: 0.9rem; font-weight: 700; color: var(--text-primary); }
+
+@media (max-width: 600px) {
+  .lb-table-header, .lb-row { grid-template-columns: 40px 1fr 80px; }
+  .lb-table-header span:nth-child(3), .lb-completed { display: none; }
+  .podium { flex-wrap: wrap; justify-content: center; }
+}

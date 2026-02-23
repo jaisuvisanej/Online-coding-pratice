@@ -1,0 +1,50 @@
+.retry-indicator {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-secondary);
+  border-radius: var(--radius-md);
+  padding: 8px 14px;
+}
+
+.retry-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.retry-dots {
+  display: flex;
+  gap: 5px;
+}
+
+.retry-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  transition: background var(--transition-normal), transform var(--transition-fast);
+}
+
+.retry-dot-active {
+  background: var(--accent-primary);
+  box-shadow: 0 0 8px rgba(124, 58, 237, 0.5);
+}
+
+.retry-dot-used {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+.retry-count {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  min-width: 28px;
+}
+
+.retry-count-low { color: var(--accent-warning); }
+.retry-count-zero { color: var(--accent-danger); }
