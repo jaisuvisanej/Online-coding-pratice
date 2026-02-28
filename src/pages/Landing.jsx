@@ -115,7 +115,7 @@ export default function Landing() {
             <div className="logo-icon"><Code2 size={16} /></div>
             <span>Code<span style={{ color: 'var(--accent-secondary)' }}>Lab</span></span>
           </div>
-          <p className="footer-copy">© 2026 CodeLab. Practice, Learn, Master.</p>
+          <p className="footer-copy">© 2026 BeCoderzz. Practice, Learn, Master.</p>
           <div className="footer-links">
             <Link to="/challenges">Challenges</Link>
             <Link to="/leaderboard">Leaderboard</Link>
